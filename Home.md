@@ -1,4 +1,4 @@
-CMPE/SE Senior Design Project: AI Based Cost Estimation System
+CMPE/SE Senior Design Project: AI Based Cost Estimation System </ br>
 by Manmeet Gill, Sidarth Shahri, Manpreet Singh, Karthik Tella
 
 Phases:
