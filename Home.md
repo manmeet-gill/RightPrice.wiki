@@ -1,6 +1,8 @@
 **CMPE/SE Senior Design Project: AI Based Cost Estimation System**  
 by Manmeet Gill, Sidarth Shahri, Manpreet Singh, Karthik Tella
 
+Soft Deadline: October 24, 2019
+
 Phases:
 * Phase I - Data Collection
 * Phase II - Machine Learning Model
